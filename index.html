@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: lightyellow;
+            padding: 65px 30px 30px 30px;
+            min-height: 1800px;
+        }
+        h1, h2 { color: darkorange;}
+
+        .top-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: darkorange;
+            color: white;
+            padding: 14px 20px;
+        }
+
+        .list-item {
+            background-color: white;
+            border: 2px solid darkorange;
+            padding: 10px 20px;
+            margin: 5px 0;
+        }
+
+        .Special-item {
+            position: relative;
+            left: 30px;
+            background-color: gold;
+            padding: 10px 20px;
+        }
+
+        .pet-card {
+            position: relative;
+            background-color: white;
+            border: 3px solid darkorange;
+            padding: 15px 25px;
+        }
+
+        .badge{
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            background-color: forestgreen;
+            color: white;
+            padding: 4px 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">My pet page - buddy the labrador</div>
+    <h1>Meet buddy</h1>
+
+     <h2>Static</h2>
+    <div class="list-item">Breed: Labrador</div>
+    <div class="list-item">Ages: 2 years old</div>
+
+    <h2>Relative</h2>
+    <p>This note shifts right from its normal spot</p>
+    <div class="Special-note">Pet of the month</div>
+
+    <h2>Absolute</h2>
+    <p>The badge is pinned to the cornor of the card</p>
+    <div class="pet-card">
+        <p>Buddy - labrador, 2 years</p>
+        <div class="badge">Adopted!</div>
+    </div>
+</body>
+</html>
